@@ -10,7 +10,7 @@
 - `results.csv`: the benchmark output used in the slides.
 
 ## Run
-    cd final/src
+    cd src
     g++ -O2 -std=c++17 bench_real.cpp OrderBook.cpp OrderBookMap.cpp -o bench_real
     ./bench_real --runs 15 ../data/2026-09-28.csv ../data/2026-09-29.csv ../data/2026-09-30.csv
 
