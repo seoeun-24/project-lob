@@ -1,0 +1,4 @@
+.DS_Store
+*.o
+bench_real
+final_charts/
